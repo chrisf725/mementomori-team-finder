@@ -144,7 +144,8 @@ const soulColorMap = {
     3: 'Emerald',
     4: 'Amber',
     5: 'Radiance',
-    6: 'Chaos'
+    6: 'Chaos',
+    7: 'Cinder'
 }
 
 Promise.all([
